@@ -1,4 +1,3 @@
-# Autumn
 The _Autumn project_ started with one goal in mind: to improve the experience of making mods for [Super Mario 3D Land](https://en.wikipedia.org/wiki/Super_Mario_3D_Land). Currently, its main focus is to develop a modern and robust stage editor to replace the current ones.
 
 ## Goals
